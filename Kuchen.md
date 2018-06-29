@@ -1,1 +1,0 @@
-Willkommen beim oncampus Kuchen Projekt.
